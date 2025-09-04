@@ -1,0 +1,76 @@
+@font-face {
+  src: url(CursedTimerUlil-Aznm.ttf);
+  font-family: CursedTimerUlil-Aznm;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100svw;
+  height: 100svh;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1b244a;
+  width: 575px;
+  height: 385px;
+  font-size: 40px;
+}
+
+.container .score_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #eeeeee;
+}
+
+.score_container .score {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+
+  width: 155px;
+  height: 120px;
+
+  background-color: #080001;
+  color: #f94f6d;
+  border-radius: 5px;
+
+  font-size: 90px;
+  font-family: CursedTimerUlil-Aznm;
+}
+
+button {
+  background-color: #1b244a;
+  color: #9aabd8;
+  font-family: CursedTimerUlil-Aznm;
+  border: 2px solid #9aabd8;
+  font-size: 18px;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #9aabd8;
+  color: #1b244a;
+}
+
+button:active {
+  background-color: #0b101a;
+  color: #9aabd8;
+}
+
+.reset_btn {
+  align-self: flex-start;
+  margin: 30px;
+}

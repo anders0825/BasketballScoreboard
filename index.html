@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <script src="index.js" defer></script>
+    <title>Scrimba: Basketball Scoreboard</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="score_container">
+        <h3>HOME</h3>
+        <span id="home_score" class="score">0</span>
+        <div class="score_btn">
+          <button id="btn_1" onclick="homeAdd(1)">+1</button>
+          <button id="btn_2" onclick="homeAdd(2)">+2</button>
+          <button id="btn_3" onclick="homeAdd(3)">+3</button>
+        </div>
+      </div>
+      <button id="reset_btn" class="reset_btn" onclick="scoreReset()">
+        RESET
+      </button>
+      <div class="score_container">
+        <h3>GUEST</h3>
+        <span id="guest_score" class="score">0</span>
+        <div class="score_btn">
+          <button id="btn_1" onclick="guestAdd(1)">+1</button>
+          <button id="btn_2" onclick="guestAdd(2)">+2</button>
+          <button id="btn_3" onclick="guestAdd(3)">+3</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
